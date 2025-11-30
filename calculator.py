@@ -1,5 +1,7 @@
-def add(a, b):
-    """Повертає суму a і b"""
-    return a + b
-if __name__ == "__main__":
-    print("2 + 3 =", add(2, 3))
+x = float(input("x ="))
+s = str(input("s ="))
+y = float(input("y ="))
+if s == "+":
+   print(x + y)
+elif s == "-":
+   print(x - y)
